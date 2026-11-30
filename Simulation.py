@@ -1,5 +1,5 @@
 class Simulation:
-    def init_(self)_:
+    def __init__(self)_:
         self.market = Supermarket("АТБ", "м. Вінниця")
         self.discount = Discount(
             "SUPER2026", 10, 500, True, "Знижка 10%"
