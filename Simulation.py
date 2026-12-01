@@ -1,5 +1,5 @@
 class Simulation:
-    def __init__(self)_:
+    def __init__(self):
         self.market = Supermarket("АТБ", "м. Вінниця")
         self.discount = Discount(
             "SUPER2026", 10, 500, True, "Знижка 10%"
@@ -125,7 +125,8 @@ class Simulation:
                     self.next_order_id,
                     self.customer
                 )
-              if self.current_order.complete_payment(
+
+                if self.current_order.complete_payment(
                     self.discount, code
                 ):
                     self.market.orders.append(self.current_order)
