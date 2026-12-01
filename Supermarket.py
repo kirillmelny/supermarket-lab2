@@ -1,5 +1,5 @@
 class Supermarket:
-    def __init__(self, name, address)_:
+    def __init__(self, name, address):
         self.name = name
         self.address = address
         self.products = []
